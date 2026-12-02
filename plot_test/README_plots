@@ -1,0 +1,19 @@
+# Note about plots
+
+>** Names **
+Names follow the information of the model used to fit the spectrum "-model_Xst_Y-"
+with X="" or "n"; if X= " n ", no stellar templates are included,
+Y=[1,2,3,4] indicates the model number used for fitting the spectrum
+If the name includes "_ini", it means that was the initial model before
+using the DWT routine. Notice that if the initial model is selected as the
+best-fitting model, no new plot is created (Can be modified)
+
+>** Plots **
+The example fits resulted in 4 out of 5 best-fit using the initial model.
+For spectrum spec-0449-51900-0614.fits two plots are created. The first one is the 
+fit with the initial model (model-1) and the second with the best model (model-3).
+In this case, we can check that model-3 is fitting the outflow component of 
+[OIII]5007A. For spec-2004-53737-0466.fits AMARU tests model-3, but the improvement
+is not enough to be the best-fit model, and it keeps the model-1 results.
+
+These examples show the capabilities and capacity limits of AMARU.
