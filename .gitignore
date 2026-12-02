@@ -1,0 +1,52 @@
+# IDEs
+.idea/
+.vscode/
+
+# Jupyter Notebook
+**/.ipynb_checkpoints/
+amaru/templates/EMILES_PADOVA00_BASE_CH_FITS/*.fits
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.bak
+
+# Distribution/build artifacts
+*.egg-info/
+dist/
+build/
+htmlcov/
+
+# Docs
+docs/_build/
+
+# Coverage/test/tox
+.coverage
+.tox/
+test-results/
+
+# macOS and Fuse
+.DS_Store
+.fuse*
+
+# Environments
+.env/
+.venv/
+venv/
+ENV/
+
+# Logs
+*.log
+pylint-result.txt
+
+# Node
+node_modules/
+
+# Project-specific outputs
+dependency-graphs/
+uml-diagrams/
+pydoer-graphs/
+
+# Misc
+*.pdf
+*.html
