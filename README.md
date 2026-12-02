@@ -1,7 +1,7 @@
-# amaru_v0.3.0
+# AMARU
 **Automatic Multiscale Analysis for Recommendation of AGN Models**
 
-> **Note:** Consider renaming the repository to simply `amaru` for clarity.
+> **Current version** V0.3.0
 
 ---
 
@@ -30,3 +30,5 @@ If you use this code or data, please cite:
 ## Automatic Multiscale Analysis for Recommendation of AGN Models
 
 For sdfmaps: https://drive.google.com/file/d/1xmAc2QCsHnmMHS9cCLUtuj5mjnf-y3_K/view?usp=sharing
+
+> **For version V0.1.0 visit the old repositiry https://github.com/santiagobg/amaru_v01/
